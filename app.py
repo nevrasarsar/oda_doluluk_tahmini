@@ -8,7 +8,7 @@ def yukle():
 
 @st.cache_data
 def veri():
-    return pd.read_csv("data/Occupancy_Estimation.csv")
+    return pd.read_csv("Occupancy_Estimation.csv")
 
 paket, df = yukle(), veri()
 model, sutunlar = paket["model"], paket["sutunlar"]
